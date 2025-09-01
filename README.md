@@ -142,6 +142,6 @@ This project is licensed under the MIT License.
 ---
 
 <div align="center">
-  <p>Built with ❤️ by me using React & TypeScript</p>
+  <p>Built with ❤️ by David using React & TypeScript</p>
   <p>Powered by Open Library API</p>
 </div>
