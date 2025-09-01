@@ -1,0 +1,138 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Literary color palette */
+    --background: 42 15% 97%;
+    --foreground: 25 25% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 25 25% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 25 25% 15%;
+
+    --primary: 25 35% 25%;
+    --primary-foreground: 42 50% 95%;
+
+    --secondary: 42 25% 90%;
+    --secondary-foreground: 25 35% 25%;
+
+    --muted: 42 20% 94%;
+    --muted-foreground: 25 15% 45%;
+
+    --accent: 200 85% 45%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 42 20% 88%;
+    --input: 42 20% 88%;
+    --ring: 200 85% 45%;
+
+    /* Custom book-themed colors */
+    --book-spine: 25 45% 35%;
+    --book-page: 42 50% 96%;
+    --book-gold: 45 85% 55%;
+    --warm-brown: 25 35% 25%;
+    --cream: 42 40% 94%;
+    
+    /* Gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(42 25% 90%), hsl(42 50% 96%));
+    --gradient-card: linear-gradient(145deg, hsl(0 0% 100%), hsl(42 20% 98%));
+    --gradient-accent: linear-gradient(135deg, hsl(200 85% 45%), hsl(200 75% 55%));
+    
+    /* Shadows */
+    --shadow-book: 0 4px 20px -4px hsl(25 35% 25% / 0.15);
+    --shadow-card: 0 2px 15px -3px hsl(25 25% 15% / 0.1);
+    --shadow-elegant: 0 8px 30px -8px hsl(25 35% 25% / 0.2);
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 25 35% 8%;
+    --foreground: 42 40% 92%;
+
+    --card: 25 35% 10%;
+    --card-foreground: 42 40% 92%;
+
+    --popover: 25 35% 10%;
+    --popover-foreground: 42 40% 92%;
+
+    --primary: 42 40% 92%;
+    --primary-foreground: 25 35% 8%;
+
+    --secondary: 25 25% 15%;
+    --secondary-foreground: 42 40% 92%;
+
+    --muted: 25 25% 15%;
+    --muted-foreground: 42 15% 65%;
+
+    --accent: 200 85% 55%;
+    --accent-foreground: 25 35% 8%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 25 25% 20%;
+    --input: 25 25% 20%;
+    --ring: 200 85% 55%;
+
+    /* Dark theme custom colors */
+    --book-spine: 42 30% 75%;
+    --book-page: 25 25% 12%;
+    --book-gold: 45 75% 65%;
+    --warm-brown: 42 30% 75%;
+    --cream: 25 25% 18%;
+    
+    --gradient-hero: linear-gradient(135deg, hsl(25 35% 8%), hsl(25 25% 12%));
+    --gradient-card: linear-gradient(145deg, hsl(25 35% 10%), hsl(25 25% 15%));
+    --gradient-accent: linear-gradient(135deg, hsl(200 85% 45%), hsl(200 75% 55%));
+    
+    --shadow-book: 0 4px 20px -4px hsl(0 0% 0% / 0.4);
+    --shadow-card: 0 2px 15px -3px hsl(0 0% 0% / 0.3);
+    --shadow-elegant: 0 8px 30px -8px hsl(0 0% 0% / 0.5);
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
